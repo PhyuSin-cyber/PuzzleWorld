@@ -1,5 +1,7 @@
 # PuzzleWorld
 
+**Live Demo:** [Play PuzzleWorld](https://phyusin-cyber.github.io/PuzzleWorld/)
+
 An interactive browser-based puzzle game built with HTML5, CSS3, and JavaScript. It features multiple difficulty levels, a how-to-play guide, customizable settings, and a dedicated statistics page.
 
 ## Features
